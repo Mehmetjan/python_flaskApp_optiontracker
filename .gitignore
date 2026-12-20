@@ -1,0 +1,33 @@
+# Browser drivers
+chromedriver
+chromedriver.exe
+geckodriver
+geckodriver.exe
+IEDriverServer.exe
+msedgedriver.exe
+
+# Build outputs and compiled artifacts
+target/
+bin/
+obj/
+build/
+dist/
+*.class
+*.pyc
+__pycache__/
+
+# Virtualenvs and dependency folders
+venv/
+.venv/
+node_modules/
+
+# IDE and OS metadata
+.idea/
+*.iml
+.metadata/
+.classpath
+.project
+.settings/
+.vscode/
+.DS_Store
+Thumbs.db
